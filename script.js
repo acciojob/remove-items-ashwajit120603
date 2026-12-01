@@ -6,5 +6,5 @@ let btn=document.querySelector("input");
 	
 btn.onclick=function removeElement(){
 	let index=select.selectedIndex;
-	select.options[Index]=null;
+	select.options[index]=null;
 }
