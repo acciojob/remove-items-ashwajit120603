@@ -5,5 +5,6 @@ let select=document.getElementById("colorSelect");
 let btn=document.querySelector("input");
 	
 btn.onclick=function removeElement(){
-	select.remove(select.selectedIndex);
+	let index=select.selectedIndex;
+	select.options[Index]=null;
 }
